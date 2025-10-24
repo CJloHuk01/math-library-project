@@ -3,11 +3,11 @@
   "WorkspaceRootPath": "C:\\Users\\Alexander\\Desktop\\MathLibraryProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6A21F59D-3AC9-4789-8C9C-21799783D05B}|MathLibrary\\MathLibrary.csproj|C:\\Users\\Alexander\\Desktop\\MathLibraryProject\\mathlibrary\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6A21F59D-3AC9-4789-8C9C-21799783D05B}|MathLibrary\\MathLibrary.csproj|c:\\users\\alexander\\desktop\\mathlibraryproject\\mathlibrary\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6A21F59D-3AC9-4789-8C9C-21799783D05B}|MathLibrary\\MathLibrary.csproj|solutionrelative:mathlibrary\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{77523D0E-5928-40F1-816E-5483E0947B3B}|MathLibrary.Client\\MathLibrary.Client.csproj|c:\\users\\alexander\\desktop\\mathlibraryproject\\mathlibrary.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{77523D0E-5928-40F1-816E-5483E0947B3B}|MathLibrary.Client\\MathLibrary.Client.csproj|C:\\Users\\Alexander\\Desktop\\MathLibraryProject\\mathlibrary.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{77523D0E-5928-40F1-816E-5483E0947B3B}|MathLibrary.Client\\MathLibrary.Client.csproj|solutionrelative:mathlibrary.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -36,7 +36,7 @@
               "RelativeDocumentMoniker": "MathLibrary\\Calculator.cs",
               "ToolTip": "C:\\Users\\Alexander\\Desktop\\MathLibraryProject\\MathLibrary\\Calculator.cs",
               "RelativeToolTip": "MathLibrary\\Calculator.cs",
-              "ViewState": "AgIAADkAAAAAAAAAAAAAAEIAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACQAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-11T11:17:56.126Z",
               "EditorCaption": ""
@@ -51,8 +51,7 @@
               "RelativeToolTip": "MathLibrary.Client\\Program.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAADwvw8AAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-11T11:12:03.936Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-11T11:12:03.936Z"
             }
           ]
         }

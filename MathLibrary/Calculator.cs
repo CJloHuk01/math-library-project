@@ -40,7 +40,7 @@ namespace MathLibrary
             double c = Math.Pow(a,b);
             return c;
         }
-        //
+        //метод вычисления факториал числа
         public static long Factorial(double a)
         {
             if (a == 0 || a == 1)
