@@ -67,6 +67,7 @@ namespace MathLibrary
             }
             return true;
         }
+        //метод решения квадратного уравнения
         public static string SolveQuadratic(double a, double b, double c, out double? x1, out double? x2)
         {
             x1 = null;
@@ -98,6 +99,7 @@ namespace MathLibrary
                 x2 = (-b + sqrtD) / (2 * a);
             }
             return $"x1 = {x1}, x2 = {x2}";
+
         }
     }
 }
