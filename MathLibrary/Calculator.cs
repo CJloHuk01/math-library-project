@@ -103,5 +103,44 @@ namespace MathLibrary
             return $"x1 = {x1}, x2 = {x2}";
 
         }
+        public static double CalculateCircleArea(double radius)
+        {
+            if (radius < 0)
+                throw new ArgumentException("Радиус не может быть отрицательным");
+
+            return Math.PI * Math.Pow(radius, 2);
+        }
+        // Цельсий в Фаренгейт
+        public static double CelsiusToFahrenheit(double celsius)
+        {
+            return (celsius * 9 / 5) + 32;
+        }
+
+        // Фаренгейт в Цельсий
+        public static double FahrenheitToCelsius(double fahrenheit)
+        {
+            return (fahrenheit - 32) * 5 / 9;
+        }
+
+        // Цельсий в Кельвин
+        public static double CelsiusToKelvin(double celsius)
+        {
+            return celsius + 273.15;
+        }
+
+        // Кельвин в Цельсий
+        public static double KelvinToCelsius(double kelvin)
+        {
+            return kelvin - 273.15;
+        }
+        public static double CalculateHypotenuseSafe(double a, double b)
+        {
+            if (a < 0 || b < 0)
+                throw new ArgumentException("Длины сторон не могут быть отрицательными");
+            if (a > Math.Sqrt(double.MaxValue) || b > Math.Sqrt(double.MaxValue))
+                throw new ArgumentException("Слишком большие значения сторон");
+
+            return Math.Sqrt(a * a + b * b);
+        }
     }
 }
