@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alexander\\Desktop\\MathLibrary\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77523D0E-5928-40F1-816E-5483E0947B3B}|MathLibrary.Client\\MathLibrary.Client.csproj|c:\\users\\alexander\\desktop\\mathlibrary\\mathlibrary.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77523D0E-5928-40F1-816E-5483E0947B3B}|MathLibrary.Client\\MathLibrary.Client.csproj|solutionrelative:mathlibrary.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A21F59D-3AC9-4789-8C9C-21799783D05B}|MathLibrary\\MathLibrary.csproj|C:\\Users\\Alexander\\Desktop\\MathLibrary\\mathlibrary\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A21F59D-3AC9-4789-8C9C-21799783D05B}|MathLibrary\\MathLibrary.csproj|solutionrelative:mathlibrary\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 308,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "C:\\Users\\Alexander\\Desktop\\MathLibrary\\MathLibrary\\Calculator.cs",
+              "RelativeDocumentMoniker": "MathLibrary\\Calculator.cs",
+              "ToolTip": "C:\\Users\\Alexander\\Desktop\\MathLibrary\\MathLibrary\\Calculator.cs",
+              "RelativeToolTip": "MathLibrary\\Calculator.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAowEUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:17:56.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alexander\\Desktop\\MathLibrary\\MathLibrary.Client\\Program.cs",
+              "RelativeDocumentMoniker": "MathLibrary.Client\\Program.cs",
+              "ToolTip": "C:\\Users\\Alexander\\Desktop\\MathLibrary\\MathLibrary.Client\\Program.cs",
+              "RelativeToolTip": "MathLibrary.Client\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvxgAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:12:03.936Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

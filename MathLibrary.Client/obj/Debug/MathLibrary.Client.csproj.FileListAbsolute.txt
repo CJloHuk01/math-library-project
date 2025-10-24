@@ -1,0 +1,11 @@
+C:\Users\Alexander\Desktop\MathLibrary\MathLibrary.Client\bin\Debug\MathLibrary.Client.exe.config
+C:\Users\Alexander\Desktop\MathLibrary\MathLibrary.Client\bin\Debug\MathLibrary.Client.exe
+C:\Users\Alexander\Desktop\MathLibrary\MathLibrary.Client\bin\Debug\MathLibrary.Client.pdb
+C:\Users\Alexander\Desktop\MathLibrary\MathLibrary.Client\bin\Debug\MathLibrary.dll
+C:\Users\Alexander\Desktop\MathLibrary\MathLibrary.Client\bin\Debug\MathLibrary.pdb
+C:\Users\Alexander\Desktop\MathLibrary\MathLibrary.Client\obj\Debug\MathLibrary.Client.csproj.AssemblyReference.cache
+C:\Users\Alexander\Desktop\MathLibrary\MathLibrary.Client\obj\Debug\MathLibrary.Client.csproj.CoreCompileInputs.cache
+C:\Users\Alexander\Desktop\MathLibrary\MathLibrary.Client\obj\Debug\MathLibr.9D6013DE.Up2Date
+C:\Users\Alexander\Desktop\MathLibrary\MathLibrary.Client\obj\Debug\MathLibrary.Client.exe
+C:\Users\Alexander\Desktop\MathLibrary\MathLibrary.Client\obj\Debug\MathLibrary.Client.pdb
+C:\Users\Alexander\Desktop\MathLibrary\MathLibrary.Client\obj\Debug\MathLibrary.Client.exe.config
