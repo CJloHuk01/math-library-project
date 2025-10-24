@@ -34,11 +34,13 @@ namespace MathLibrary
                 return c;
             }
         }
+        //метод возведения в степень
         public static double Power(double a, double b)
         {
             double c = Math.Pow(a,b);
             return c;
         }
+        //
         public static long Factorial(double a)
         {
             if (a == 0 || a == 1)
