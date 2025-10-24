@@ -13,6 +13,7 @@ namespace MathLibrary
             double c = a+b;
             return c;
         }
+        //метод вычитания
         public static double Subtract(double a, double b)
         {
             double c = a - b;
